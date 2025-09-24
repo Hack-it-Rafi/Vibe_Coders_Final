@@ -16,7 +16,7 @@ export default function Root() {
       case "Dashboard":
         return <Dashboard></Dashboard>;
       case "Profile":
-        return <div>Your Profile Infooooo</div>;
+        return <div>Your Profile Info</div>;
       case "Seek Jobs":
         return <SeekJobs></SeekJobs>;
       default:

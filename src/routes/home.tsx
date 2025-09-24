@@ -1,35 +1,35 @@
 import { useState } from 'react';
+import Chat from '../common/chat';
 
 const Home = () => {
     const [jobTitle, setJobTitle] = useState('');
     const [jobDescription, setJobDescription] = useState('');
-    // const [showChat, setShowChat] = useState(false);
+    const [showChat, setShowChat] = useState(false);
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
-        // setShowChat(true);
+        setShowChat(true);
     };
 
 
-    // if (showChat) {
-    //     const chatContext = `Content Creation Request:
-    //                 Job Title: ${jobTitle}
-    //                 Job Description: ${jobDescription}
+    if (showChat) {
+        const chatContext = `Content Creation Request:
+                    Job Title: ${jobTitle}
+                    Job Description: ${jobDescription}
 
-    //                 Please help the client with the following:
-    //                 1. Discuss and finalize the content requirements
-    //                 2. Establish project goals and objectives
-    //                 3. Determine project timeline and deadlines
-    //                 4. Discuss budget and payment terms
-    //                 5. Provide guidance on content strategy and approach
+                    Please help the client with the following:
+                    1. Discuss and finalize the content requirements
+                    2. Establish project goals and objectives
+                    3. Determine project timeline and deadlines
+                    4. Discuss budget and payment terms
+                    5. Provide guidance on content strategy and approach
 
-    //                 Please start by introducing yourself as a content creation specialist and ask the client about their specific needs and expectations.`;
-    //     return <Page
-    //         agentId={agents[0].id}
-    //         chatContext={chatContext}
-    //         sourceComponent="home"
-    //     />;
-    // }
+                    Please start by introducing yourself as a content creation specialist and ask the client about their specific needs and expectations.`;
+        return <Chat
+            agentId={"gsgsd"}
+            chatContext={chatContext}
+        />;
+    }
 
     return (
         <div className="flex">
