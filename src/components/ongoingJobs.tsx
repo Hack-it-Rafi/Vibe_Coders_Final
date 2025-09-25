@@ -25,12 +25,11 @@ const OngoingJobs = () => {
                 <div className="flex overflow-x-auto gap-4 scrollbar-thin scrollbar-thumb-gray-700 scrollbar-track-gray-900">
                     {appliedJobs.map((job) => (
                         <div
-                            key={job.id}
                             className="min-w-[250px] bg-black border border-white p-4 rounded-md flex-shrink-0"
                         >
                             <h3 className="text-lg mb-2">Job Description</h3>
-                            <p className="mb-2">{job.description}</p>
-                            <p className="mb-2">Posted By: <span className="text-gray-400">#{job.agent}</span></p>
+                            <p className="mb-2">{job}</p>
+                            <p className="mb-2">Posted By: <span className="text-gray-400">#{job}</span></p>
                         </div>
                     ))}
                 </div>

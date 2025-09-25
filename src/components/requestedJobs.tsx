@@ -8,7 +8,7 @@ interface Job {
     agent: string;
 }
 
-const RequestedJobs = ({ onSelectAgent }: { onSelectAgent: (agentId: string, description: string) => void }) => {
+const RequestedJobs = () => {
     const { account } = useWallet();
     const [appliedJobs, setAppliedJobs] = useState<Job[]>([]);
 
@@ -46,7 +46,7 @@ const RequestedJobs = ({ onSelectAgent }: { onSelectAgent: (agentId: string, des
                         return (
                             <div
                                 key={job.id}
-                                onClick={() => agentId && onSelectAgent(agentId, job.description)}
+                                onClick={() => agentId }
                                 className="cursor-pointer min-w-[250px] bg-black border border-white p-4 rounded-md flex-shrink-0 hover:bg-gray-800 transition"
                             >
                                 <h3 className="text-lg mb-2">Job Description</h3>

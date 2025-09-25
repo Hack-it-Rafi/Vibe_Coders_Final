@@ -14,17 +14,8 @@ const Home = () => {
 
     if (showChat) {
         const chatContext = `Content Creation Request:
-                    Job Title: ${jobTitle}
-                    Job Description: ${jobDescription}
-
-                    Please help the client with the following:
-                    1. Discuss and finalize the content requirements
-                    2. Establish project goals and objectives
-                    3. Determine project timeline and deadlines
-                    4. Discuss budget and payment terms
-                    5. Provide guidance on content strategy and approach
-
-                    Please start by introducing yourself as a content creation specialist and ask the client about their specific needs and expectations.`;
+                    Content Title: ${jobTitle}
+                    Content Description: ${jobDescription}`;
         return <Chat
             agentId={"gsgsd"}
             chatContext={chatContext}

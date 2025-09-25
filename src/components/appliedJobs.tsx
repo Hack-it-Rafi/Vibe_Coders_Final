@@ -1,15 +1,15 @@
-import { useState } from "react";
+
 import OngoingJobs from "./ongoingJobs";
 import RequestedJobs from "./requestedJobs";
 
 const AppliedJobs = () => {
-    const [selectedAgentId, setSelectedAgentId] = useState<string | null>(null);
-    const [jobDescription, setJobDescription] = useState<string | null>(null);
+    // const [selectedAgentId, setSelectedAgentId] = useState<string | null>(null);
+    // const [jobDescription, setJobDescription] = useState<string | null>(null);
 
-    const handleSelectAgent = (agentId: string, description: string) => {
-        setSelectedAgentId(agentId);
-        setJobDescription(description);
-    };
+    // const handleSelectAgent = (agentId: string, description: string) => {
+    //     setSelectedAgentId(agentId);
+    //     setJobDescription(description);
+    // };
 
     // if (selectedAgentId && jobDescription) {
     //     const chatContext = `Job Description: ${jobDescription}`;
@@ -22,7 +22,7 @@ const AppliedJobs = () => {
 
     return (
         <div>
-            <RequestedJobs onSelectAgent={handleSelectAgent} />
+            <RequestedJobs />
             <OngoingJobs />
         </div>
     );

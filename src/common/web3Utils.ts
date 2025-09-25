@@ -68,18 +68,20 @@ export const addTokenToWallet = async (
 
     const wasAdded = await window.ethereum.request({
       method: "wallet_watchAsset",
-      params: {
-        type: "ERC20",
-        options: {
-          address: tokenAddress,
-          symbol: tokenSymbol,
-          decimals: tokenDecimals,
-          image: tokenImage,
+      params: [
+        {
+          type: "ERC20",
+          options: {
+            address: tokenAddress,
+            symbol: tokenSymbol,
+            decimals: tokenDecimals,
+            image: tokenImage,
+          },
         },
-      },
+      ],
     });
 
-    return wasAdded;
+    return Boolean(wasAdded);
   } catch (error) {
     console.error("Error adding token to wallet:", error);
     return false;
