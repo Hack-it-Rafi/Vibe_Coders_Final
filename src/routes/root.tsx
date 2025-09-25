@@ -5,6 +5,7 @@ import Home from "./home";
 import Navbar from "../common/navbar";
 import Sidebar from "../common/sidebar";
 import WalletProvider from "../contexts/walletContext";
+import Profile from "../components/Profile";
 
 export default function Root() {
   const [currentPage, setCurrentPage] = useState("Home");
@@ -16,7 +17,7 @@ export default function Root() {
       case "Dashboard":
         return <Dashboard></Dashboard>;
       case "Profile":
-        return <div>Your Profile Info</div>;
+        return <Profile></Profile>;
       case "Seek Jobs":
         return <SeekJobs></SeekJobs>;
       default:

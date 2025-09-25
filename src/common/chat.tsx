@@ -18,8 +18,8 @@ const Chat = ({ agentId, chatContext }: ChatProps) => {
     const messagesEndRef = useRef<HTMLDivElement>(null);
 
     // Agent API endpoint
-    // const AGENT_API_URL = 'http://localhost:5000/api/agent/chat'; // or whatever port your backend runs on
-    const AGENT_API_URL = 'https://cmfy9so1f663u2py5v2lkqba8.agent.pa.smyth.ai/'
+    const AGENT_API_URL = 'http://localhost:5000/api/agent/chat'; // or whatever port your backend runs on
+    // const AGENT_API_URL = 'https://cmfy9so1f663u2py5v2lkqba8.agent.pa.smyth.ai/'
 
     const scrollToBottom = () => {
         messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
